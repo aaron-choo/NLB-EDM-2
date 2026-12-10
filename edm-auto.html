@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office">
+
+<head>
+     <meta charset="utf-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+     <meta name="x-apple-disable-message-reformatting">
+     <meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+     <meta name="color-scheme" content="light dark">
+     <meta name="supported-color-schemes" content="light dark">
+     <title>Four Classics: Recast &amp; Retold — Automatic light / dark edition</title>
+     <!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]-->
+     <style>
+          @font-face {
+               font-family: 'Agipo';
+               src: url('./fonts/Agipo%20Bold.otf') format('opentype');
+               font-weight: 700;
+               font-style: normal;
+          }
+
+          @font-face {
+               font-family: 'Agipo';
+               src: url('./fonts/Agipo%20Bold%20Italic.otf') format('opentype');
+               font-weight: 700;
+               font-style: italic;
+          }
+
+          @font-face {
+               font-family: 'Transducer Condensed';
+               src: url('./fonts/Transducer%20Condensed%20Bold.otf') format('opentype');
+               font-weight: 700;
+               font-style: normal;
+          }
+
+          @font-face {
+               font-family: 'Transducer Condensed';
+               src: url('./fonts/Transducer%20Condensed%20Bold%20Oblique.otf') format('opentype');
+               font-weight: 700;
+               font-style: italic;
+          }
+
+          body,
+          table,
+          td {
+               font-family: 'Agipo', Arial, Helvetica, sans-serif;
+               font-weight: 700;
+          }
+
+          .theme-text {
+               font-family: 'Transducer Condensed', Impact, 'Arial Narrow', Arial, sans-serif;
+               font-weight: 700;
+          }
+
+          em,
+          i {
+               font-family: 'Agipo', Arial, Helvetica, sans-serif;
+               font-weight: 700;
+               font-style: italic;
+          }
+
+          html,
+          body {
+               margin: 0 !important;
+               padding: 0 !important;
+               width: 100% !important;
+          }
+
+          table,
+          td {
+               mso-table-lspace: 0pt;
+               mso-table-rspace: 0pt;
+               border-collapse: collapse;
+          }
+
+          img {
+               border: 0;
+               outline: none;
+               text-decoration: none;
+               -ms-interpolation-mode: bicubic;
+          }
+
+          a[x-apple-data-detectors] {
+               color: inherit !important;
+               text-decoration: none !important;
+          }
+
+          @media screen and (max-width:600px) {
+               .email-container {
+                    width: 100% !important;
+               }
+
+               .body-pad {
+                    padding-left: 24px !important;
+                    padding-right: 24px !important;
+               }
+
+               .stack {
+                    display: block !important;
+                    width: 100% !important;
+               }
+
+               .gutter {
+                    display: block !important;
+                    width: 100% !important;
+                    height: 14px !important;
+                    line-height: 14px !important;
+               }
+
+               .desktop-break {
+                    display: none !important;
+               }
+
+               /* Remove the two-column table grid as well as stacking its cells. */
+               table.event-card,
+               table.event-card>tbody,
+               table.event-card>tbody>tr,
+               table.event-card>tr,
+               table.event-card>tbody>tr>td,
+               table.event-card>tr>td {
+                    display: block !important;
+                    width: 100% !important;
+                    max-width: 100% !important;
+                    box-sizing: border-box !important;
+               }
+
+               table.event-card {
+                    table-layout: auto !important;
+               }
+
+               td.event-copy,
+               td.event-picture {
+                    display: block !important;
+                    width: 100% !important;
+                    box-sizing: border-box !important;
+               }
+
+               td.event-copy {
+                    padding: 18px 20px !important;
+               }
+
+               td.event-picture {
+                    height: 220px !important;
+               }
+
+               td.event-picture img {
+                    width: 100% !important;
+                    height: 220px !important;
+               }
+
+               h2 {
+                    font-size: 25px !important;
+               }
+
+               h3 {
+                    font-size: 18px !important;
+                    margin-bottom: 12px !important;
+               }
+          }
+
+          /* Light is the inline fallback. Supporting clients opt into dark below. */
+          :root {
+               color-scheme: light dark;
+               supported-color-schemes: light dark;
+          }
+
+          @media (prefers-color-scheme: dark) {
+               .theme-bg {
+                    background-color: #000000 !important;
+               }
+
+               .theme-text {
+                    color: #DAAB28 !important;
+               }
+
+               .theme-inverse-bg {
+                    background-color: #DAAB28 !important;
+               }
+
+               .theme-inverse-text {
+                    color: #000000 !important;
+               }
+
+               .theme-border {
+                    border-color: #DAAB28 !important;
+               }
+
+               .brand-bg {
+                    background-color: #DAAB28 !important;
+               }
+
+               .light-art {
+                    display: none !important;
+                    max-height: 0 !important;
+                    overflow: hidden !important;
+               }
+
+               .dark-art {
+                    display: block !important;
+                    max-height: none !important;
+                    overflow: visible !important;
+               }
+          }
+
+          /* Additional Outlook dark-mode hooks, where supplied by the client. */
+          [data-ogsc] .theme-bg,
+          [data-ogsb] .theme-bg {
+               background-color: #000000 !important;
+          }
+
+          [data-ogsc] .theme-text,
+          [data-ogsb] .theme-text {
+               color: #DAAB28 !important;
+          }
+
+          [data-ogsc] .theme-inverse-bg,
+          [data-ogsb] .theme-inverse-bg {
+               background-color: #DAAB28 !important;
+          }
+
+          [data-ogsc] .theme-inverse-text,
+          [data-ogsb] .theme-inverse-text {
+               color: #000000 !important;
+          }
+
+          [data-ogsc] .theme-border,
+          [data-ogsb] .theme-border {
+               border-color: #DAAB28 !important;
+          }
+
+          [data-ogsc] .brand-bg,
+          [data-ogsb] .brand-bg {
+               background-color: #DAAB28 !important;
+          }
+
+          [data-ogsc] .light-art,
+          [data-ogsb] .light-art {
+               display: none !important;
+               max-height: 0 !important;
+               overflow: hidden !important;
+          }
+
+          [data-ogsc] .dark-art,
+          [data-ogsb] .dark-art {
+               display: block !important;
+               max-height: none !important;
+               overflow: visible !important;
+          }
+     </style>
+     <!--[if mso]>
+     <style>.event-picture img { opacity:1!important; }</style>
+     <![endif]-->
+</head>
+
+<body class="theme-bg" bgcolor="#DAAB28" style="margin:0;padding:0;background-color:#DAAB28;">
+     <!-- AUTO THEME: Uses prefers-color-scheme and Outlook data-ogsc/data-ogsb hooks.
+     Clients that ignore custom dark CSS retain the light fallback or recolour it themselves.
+     No JavaScript is used.
+     SETUP: Replace all https://example.com/REPLACE_* destinations and upload assets.
+     Replace relative image paths with public HTTPS URLs before sending. -->
+     <div class="theme-inverse-text"
+          style="display:none;font-size:1px;line-height:1px;color:#DAAB28;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">
+          Step into Four Classics: Recast &amp; Retold. Now on till 6 Jun 2027 at the National Library Building.</div>
+     <table class="theme-bg" role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
+          bgcolor="#DAAB28" style="background-color:#DAAB28;">
+          <tr>
+               <td align="center">
+                    <!--[if mso]><table role="presentation" width="600" border="0" cellspacing="0" cellpadding="0"><tr><td><![endif]-->
+                    <table class="email-container theme-bg theme-text" role="presentation" width="600" border="0"
+                         cellspacing="0" cellpadding="0" bgcolor="#DAAB28"
+                         style="width:100%;max-width:600px;background-color:#DAAB28;color:#000000;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;font-weight:bold;">
+                         <tr>
+                              <td>
+                                   <img src="assets/hero.png" width="600"
+                                        alt="四大名著 经典再叙 — Four Classics: Recast &amp; Retold. Now on till 6 Jun 2027."
+                                        border="0" style="display:block;width:100%;max-width:600px;height:auto;">
+                              </td>
+                         </tr>
+                         <tr>
+                              <td class="body-pad" style="padding:0 60px;">
+                                   <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                        <tr>
+                                             <td style="height:26px;font-size:1px;line-height:26px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <h2 class="theme-text"
+                                                       style="margin:0;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
+                                                       From epic journeys to tragic romances,<br
+                                                            class="desktop-break">walk right into the stories you’ve
+                                                       heard about.</h2>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:22px;font-size:1px;line-height:22px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <table role="presentation" border="0" cellpadding="0" cellspacing="0"
+                                                       width="100%">
+                                                       <tr>
+                                                            <td class="stack" width="210" valign="top"
+                                                                 style="width:210px;">From epic battles and daring
+                                                                 adventures to intimate dramas of love and loss, the
+                                                                 Four Great Classic Novels of Chinese literature span
+                                                                 extraordinary worlds and timeless human experiences.
+                                                                 Explore rare</td>
+                                                            <td class="gutter" width="60"
+                                                                 style="width:60px;font-size:1px;">&nbsp;</td>
+                                                            <td class="stack" width="210" valign="top"
+                                                                 style="width:210px;">treasures from the National
+                                                                 Library of China, exhibited overseas for the first
+                                                                 time, alongside interactive digital experiences and
+                                                                 artefacts from the National Library of Singapore
+                                                                 revealing the novels’ local connections.</td>
+                                                       </tr>
+                                                  </table>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:22px;font-size:1px;line-height:22px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style=""><a
+                                                       href="https://immich.vast.sg/api/assets/b2fbc1fb-e348-4d80-8eb6-2c96efeb2cce/thumbnail?key=QhbK-lhZoy4ifWzyvrj5YW6HXS1T4ygqbrW7cJocXvcoLwkezWdhGUopXadSz5kDf3k&size=preview&c=XrcDBIT4J7iId4h%2FgXcIeHB%2F%2BA%3D%3D&edited=true"
+                                                       target="_blank" aria-label="Watch the exhibition video"><img
+                                                            src="assets/video-thumb.png" width="480"
+                                                            alt="Watch the Four Classics: Recast &amp; Retold exhibition video"
+                                                            border="0"
+                                                            style="display:block;width:100%;max-width:480px;height:auto;"></a>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:22px;font-size:1px;line-height:22px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td class="theme-inverse-bg"
+                                                  style="height:1px;line-height:1px;font-size:1px;background-color:#000000;">
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:14px;font-size:1px;line-height:14px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <table role="presentation" border="0" cellpadding="0" cellspacing="0"
+                                                       width="100%">
+                                                       <tr>
+                                                            <td class="stack" width="210" valign="top"
+                                                                 style="width:210px;">Level 10, Gallery<br>National
+                                                                 Library Building<br>100 Victoria Street, S(188064)</td>
+                                                            <td class="gutter" width="60"
+                                                                 style="width:60px;font-size:1px;">&nbsp;</td>
+                                                            <td class="stack" width="210" valign="top"
+                                                                 style="width:210px;">10am – 9pm daily<br>Closed on
+                                                                 Public Holidays</td>
+                                                       </tr>
+                                                  </table>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:20px;font-size:1px;line-height:20px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <table role="presentation" border="0" cellpadding="0" cellspacing="0"
+                                                       width="100%">
+                                                       <tr>
+                                                            <td align="center">
+                                                                 <table role="presentation" border="0" cellspacing="0"
+                                                                      cellpadding="0">
+                                                                      <tr>
+                                                                           <td class="theme-inverse-bg" align="center"
+                                                                                bgcolor="#000000"
+                                                                                style="background-color:#000000;"><a
+                                                                                     class="theme-inverse-text"
+                                                                                     href="https://example.com/REPLACE_EXHIBITION_URL"
+                                                                                     target="_blank"
+                                                                                     style="display:inline-block;padding:7px 14px;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;font-weight:bold;text-decoration:none;color:#DAAB28;mso-padding-alt:0;"><!--[if mso]><i style="mso-font-width:100%;mso-text-raise:12pt;" hidden>&nbsp;&nbsp;</i><![endif]-->Visit
+                                                                                     Now
+                                                                                     &nbsp;→<!--[if mso]><i style="mso-font-width:100%;" hidden>&nbsp;&nbsp;</i><![endif]--></a>
+                                                                           </td>
+                                                                      </tr>
+                                                                 </table>
+                                                            </td>
+                                                       </tr>
+                                                  </table>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:22px;font-size:1px;line-height:22px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <h2 class="theme-text"
+                                                       style="margin:0;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:16px;line-height:1.2;font-weight:bold;color:#000000;">
+                                                       Look out for the Four Classics Roving Exhibition, happening at
+                                                       Punggol Library, Geylang East Library and Jurong East Library!
+                                                  </h2>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:14px;font-size:1px;line-height:14px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td class="theme-inverse-bg"
+                                                  style="height:1px;line-height:1px;font-size:1px;background-color:#000000;">
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:20px;font-size:1px;line-height:20px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <h2 class="theme-text"
+                                                       style="margin:0;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
+                                                       Satellite Exhibition</h2>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:20px;font-size:1px;line-height:20px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style=""><img src="assets/satellite-exhibition.jpg" width="480"
+                                                       alt="Satellite exhibition with red display panels and a pink blossom tree"
+                                                       border="0"
+                                                       style="display:block;width:100%;max-width:480px;height:auto;">
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:24px;font-size:1px;line-height:24px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <table role="presentation" border="0" cellpadding="0" cellspacing="0"
+                                                       width="100%">
+                                                       <tr>
+                                                            <td class="stack" width="210" valign="top"
+                                                                 style="width:210px;">From clever strategists to daring
+                                                                 rebels, explore five character archetypes through the
+                                                                 Four Classics and discover what makes each character
+                                                                 unique.</td>
+                                                            <td class="gutter" width="60"
+                                                                 style="width:60px;font-size:1px;">&nbsp;</td>
+                                                            <td class="stack" width="210" valign="top"
+                                                                 style="width:210px;">Plaza, Level 1,<br>National
+                                                                 Library Building</td>
+                                                       </tr>
+                                                  </table>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:20px;font-size:1px;line-height:20px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <h2 class="theme-text"
+                                                       style="margin:0;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
+                                                       Programme Highlights</h2>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:18px;font-size:1px;line-height:18px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <table class="theme-border event-card" role="presentation" border="0"
+                                                       cellpadding="0" cellspacing="0" width="100%"
+                                                       style="border:1px solid #000000;table-layout:fixed;">
+                                                       <tr>
+                                                            <td class="event-copy theme-inverse-bg theme-inverse-text"
+                                                                 width="234" valign="top" bgcolor="#000000"
+                                                                 style="width:234px;background-color:#000000;color:#DAAB28;padding:20px 12px 18px 20px;">
+                                                                 <h3 class="theme-inverse-text"
+                                                                      style="margin:0 0 20px;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
+                                                                      Curator’s Talk</h3>
+                                                                 <p class="theme-inverse-text"
+                                                                      style="margin:0;font-size:12px;line-height:17px;color:#DAAB28;">
+                                                                      Wed, 20 Jan 2027<br>7pm – 8pm<br>Level 5,
+                                                                      Possibility Room &amp; Imagination<br>Room,
+                                                                      National Library Building</p>
+                                                            </td>
+                                                            <td class="event-picture" width="212" height="150"
+                                                                 valign="middle" background="assets/curators-talk.png"
+                                                                 bgcolor="#EC008C"
+                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/curators-talk.png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 <img src="assets/curators-talk.png" width="212"
+                                                                      height="150"
+                                                                      alt="Magenta image placeholder for Curator’s Talk"
+                                                                      border="0"
+                                                                      style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                            </td>
+                                                       </tr>
+                                                       <tr>
+                                                            <td class="theme-text theme-border" colspan="2"
+                                                                 style="font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 Ever wondered what goes into creating an exhibition?
+                                                                 Join curators from the National Library of Singapore
+                                                                 for a behind-the-scenes sharing of <em
+                                                                      class="theme-text">Four Classics:
+                                                                      Recast &amp; Retold.</em> Hear lesser-known
+                                                                 stories from their research and curatorial journey, and
+                                                                 discover how the literary masterpieces continue to
+                                                                 inspire new interpretations today.</td>
+                                                       </tr>
+                                                  </table>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:18px;font-size:1px;line-height:18px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <table class="theme-border event-card" role="presentation" border="0"
+                                                       cellpadding="0" cellspacing="0" width="100%"
+                                                       style="border:1px solid #000000;table-layout:fixed;">
+                                                       <tr>
+                                                            <td class="event-copy theme-inverse-bg theme-inverse-text"
+                                                                 width="234" valign="top" bgcolor="#000000"
+                                                                 style="width:234px;background-color:#000000;color:#DAAB28;padding:20px 12px 18px 20px;">
+                                                                 <h3 class="theme-inverse-text"
+                                                                      style="margin:0 0 20px;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
+                                                                      Public Tour <span style="font-size:14px;">(led by
+                                                                           docents)</span></h3>
+                                                                 <p class="theme-inverse-text"
+                                                                      style="margin:0;font-size:12px;line-height:17px;color:#DAAB28;">
+                                                                      Sat, various dates<br>2pm – 3pm (English)<br>3pm –
+                                                                      4pm (Chinese)<br>Level 10, Gallery, National
+                                                                      Library Building</p>
+                                                            </td>
+                                                            <td class="event-picture" width="212" height="150"
+                                                                 valign="middle" background="assets/public-tour.png"
+                                                                 bgcolor="#EC008C"
+                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/public-tour.png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 <img src="assets/public-tour.png" width="212"
+                                                                      height="150"
+                                                                      alt="Magenta image placeholder for Public Tour"
+                                                                      border="0"
+                                                                      style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                            </td>
+                                                       </tr>
+                                                       <tr>
+                                                            <td class="theme-text theme-border" colspan="2"
+                                                                 style="font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 Join a guided tour of <em class="theme-text">Four
+                                                                      Classics: Recast &amp;
+                                                                      Retold!</em> Discover rare early editions,
+                                                                 fascinating stories, and interactive digital
+                                                                 experiences that bring the Four Great Classic Novels of
+                                                                 Chinese literature to life.</td>
+                                                       </tr>
+                                                  </table>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:18px;font-size:1px;line-height:18px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <table class="theme-border event-card" role="presentation" border="0"
+                                                       cellpadding="0" cellspacing="0" width="100%"
+                                                       style="border:1px solid #000000;table-layout:fixed;">
+                                                       <tr>
+                                                            <td class="event-copy theme-inverse-bg theme-inverse-text"
+                                                                 width="234" valign="top" bgcolor="#000000"
+                                                                 style="width:234px;background-color:#000000;color:#DAAB28;padding:20px 12px 18px 20px;">
+                                                                 <h3 class="theme-inverse-text"
+                                                                      style="margin:0 0 20px;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
+                                                                      Guided Tour <span style="font-size:14px;">(by Prof
+                                                                           Liu)</span></h3>
+                                                                 <p class="theme-inverse-text"
+                                                                      style="margin:0;font-size:12px;line-height:17px;color:#DAAB28;">
+                                                                      Wed, 20 Jan 2027<br>7pm – 8pm<br>Level 5,
+                                                                      Possibility Room &amp; Imagination<br>Room,
+                                                                      National Library Building</p>
+                                                            </td>
+                                                            <td class="event-picture" width="212" height="150"
+                                                                 valign="middle" background="assets/prof-liu.jpg"
+                                                                 bgcolor="#EC008C"
+                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/prof-liu.jpg');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 <img src="assets/prof-liu.jpg" width="212" height="150"
+                                                                      alt="Professor Liu" border="0"
+                                                                      style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                            </td>
+                                                       </tr>
+                                                       <tr>
+                                                            <td class="theme-text theme-border" colspan="2"
+                                                                 style="font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 Join a guided tour of <em class="theme-text">Four
+                                                                      Classics: Recast &amp;
+                                                                      Retold!</em> Discover rare early editions,
+                                                                 fascinating stories, and interactive digital
+                                                                 experiences that bring the Four Great Classic Novels of
+                                                                 Chinese literature to life.</td>
+                                                       </tr>
+                                                  </table>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:18px;font-size:1px;line-height:18px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:16px;font-size:1px;line-height:16px;">&nbsp;</td>
+                                        </tr>
+                                        <tr>
+                                             <td style="">
+                                                  <table role="presentation" border="0" cellpadding="0" cellspacing="0"
+                                                       width="100%">
+                                                       <tr>
+                                                            <td align="center">
+                                                                 <table role="presentation" border="0" cellspacing="0"
+                                                                      cellpadding="0">
+                                                                      <tr>
+                                                                           <td class="theme-inverse-bg" align="center"
+                                                                                bgcolor="#000000"
+                                                                                style="background-color:#000000;"><a
+                                                                                     class="theme-inverse-text"
+                                                                                     href="https://example.com/REPLACE_PROGRAMMES_URL"
+                                                                                     target="_blank"
+                                                                                     style="display:inline-block;padding:7px 14px;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;font-weight:bold;text-decoration:none;color:#DAAB28;mso-padding-alt:0;"><!--[if mso]><i style="mso-font-width:100%;mso-text-raise:12pt;" hidden>&nbsp;&nbsp;</i><![endif]-->Check
+                                                                                     out more programmes
+                                                                                     &nbsp;→<!--[if mso]><i style="mso-font-width:100%;" hidden>&nbsp;&nbsp;</i><![endif]--></a>
+                                                                           </td>
+                                                                      </tr>
+                                                                 </table>
+                                                            </td>
+                                                       </tr>
+                                                  </table>
+                                             </td>
+                                        </tr>
+                                        <tr>
+                                             <td style="height:34px;font-size:1px;line-height:34px;">&nbsp;</td>
+                                        </tr>
+                                   </table>
+                              </td>
+                         </tr>
+                         <tr>
+                              <td class="brand-bg" bgcolor="#DAAB28" style="background-color:#DAAB28;">
+                                   <div class="light-art" style="display:block;"><img src="assets/footer-light.png"
+                                             width="600"
+                                             alt="Organised by National Library Singapore. In partnership with National Library of China. Part of 文明桥梁计划. Supported by Kuok Group Singapore, Community Foundation of Singapore, LWC Charity Fund, Hoperizon Fund and Birdflower Fund."
+                                             border="0" style="display:block;width:100%;max-width:600px;height:auto;">
+                                   </div>
+                                   <!--[if !mso]><!-->
+                                   <div class="dark-art"
+                                        style="display:none;max-height:0;overflow:hidden;mso-hide:all;"><img
+                                             src="assets/footer-dark.png" width="600"
+                                             alt="Organised by National Library Singapore. In partnership with National Library of China. Part of 文明桥梁计划. Supported by Kuok Group Singapore, Community Foundation of Singapore, LWC Charity Fund, Hoperizon Fund and Birdflower Fund."
+                                             border="0" style="display:block;width:100%;max-width:600px;height:auto;">
+                                   </div>
+                                   <!--<![endif]-->
+                              </td>
+                         </tr>
+                    </table>
+                    <!--[if mso]></td></tr></table><![endif]-->
+               </td>
+          </tr>
+     </table>
+</body>
+
+</html>
