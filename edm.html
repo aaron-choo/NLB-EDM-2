@@ -110,6 +110,24 @@
                     display: none !important;
                }
 
+               /* Let both intro cells flow together as one mobile paragraph. */
+               table.intro-copy,
+               table.intro-copy>tbody,
+               table.intro-copy>tbody>tr,
+               table.intro-copy>tr {
+                    display: block !important;
+                    width: 100% !important;
+               }
+
+               table.intro-copy td.stack {
+                    display: inline !important;
+                    width: auto !important;
+               }
+
+               table.intro-copy td.gutter {
+                    display: none !important;
+               }
+
                /* Remove the two-column table grid as well as stacking its cells. */
                table.event-card,
                table.event-card>tbody,
@@ -251,7 +269,7 @@
      <![endif]-->
 </head>
 
-<body class="theme-bg" bgcolor="#DAAB28" style="margin:0;padding:0;background-color:#DAAB28;">
+<body bgcolor="#e6e6e6" style="margin:0;padding:0;background-color:#e6e6e6;">
      <!-- AUTO THEME: Uses prefers-color-scheme and Outlook data-ogsc/data-ogsb hooks.
      Clients that ignore custom dark CSS retain the light fallback or recolour it themselves.
      No JavaScript is used.
@@ -260,8 +278,8 @@
      <div class="theme-inverse-text"
           style="display:none;font-size:1px;line-height:1px;color:#DAAB28;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">
           Step into Four Classics: Recast &amp; Retold. Now on till 6 Jun 2027 at the National Library Building.</div>
-     <table class="theme-bg" role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
-          bgcolor="#DAAB28" style="background-color:#DAAB28;">
+     <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
+          bgcolor="#e6e6e6" style="background-color:#e6e6e6;">
           <tr>
                <td align="center">
                     <!--[if mso]><table role="presentation" width="600" border="0" cellspacing="0" cellpadding="0"><tr><td><![endif]-->
@@ -295,8 +313,8 @@
                                         </tr>
                                         <tr>
                                              <td style="">
-                                                  <table role="presentation" border="0" cellpadding="0" cellspacing="0"
-                                                       width="100%">
+                                                  <table class="intro-copy" role="presentation" border="0"
+                                                       cellpadding="0" cellspacing="0" width="100%">
                                                        <tr>
                                                             <td class="stack" width="210" valign="top"
                                                                  style="width:210px;">From epic battles and daring
