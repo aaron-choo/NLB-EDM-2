@@ -269,7 +269,13 @@
           }
      </style>
      <!--[if mso]>
-     <style>.event-picture img { opacity:1!important; }</style>
+     <style>
+          /* Keep these dimensions in sync with the VML rectangles below.
+             208px leaves room for the event copy in Outlook's fallback fonts. */
+          table.event-card { width:360pt!important; }
+          td.event-picture { width:159pt!important;height:156pt!important; }
+          td.event-copy h3, td.event-copy p { mso-line-height-rule:exactly; }
+     </style>
      <![endif]-->
 </head>
 
@@ -299,7 +305,8 @@
                          </tr>
                          <tr>
                               <td class="body-pad" style="padding:0 60px;">
-                                   <table class="body-content" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                   <table class="body-content" role="presentation" border="0" cellpadding="0"
+                                        cellspacing="0" width="100%">
                                         <tr>
                                              <td style="height:26px;font-size:1px;line-height:26px;">&nbsp;</td>
                                         </tr>
@@ -391,14 +398,14 @@
                                                                       cellpadding="0">
                                                                       <tr>
                                                                            <td class="theme-inverse-bg" align="center"
-                                                                                bgcolor="#000000"
-                                                                                style="background-color:#000000;"><a
-                                                                                     class="theme-inverse-text"
+                                                                                bgcolor="#000000" valign="middle"
+                                                                                style="background-color:#000000;mso-padding-alt:7px 14px;">
+                                                                                <a class="theme-inverse-text"
                                                                                      href="https://example.com/REPLACE_EXHIBITION_URL"
                                                                                      target="_blank"
-                                                                                     style="display:inline-block;padding:7px 14px;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;font-weight:bold;text-decoration:none;color:#DAAB28;mso-padding-alt:0;"><!--[if mso]><i style="mso-font-width:100%;mso-text-raise:12pt;" hidden>&nbsp;&nbsp;</i><![endif]-->Visit
+                                                                                     style="display:inline-block;padding:7px 14px;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;mso-line-height-rule:exactly;font-weight:bold;text-align:center;text-decoration:none;color:#DAAB28;mso-padding-alt:0;">Visit
                                                                                      Now
-                                                                                     &nbsp;→<!--[if mso]><i style="mso-font-width:100%;" hidden>&nbsp;&nbsp;</i><![endif]--></a>
+                                                                                     &nbsp;→</a>
                                                                            </td>
                                                                       </tr>
                                                                  </table>
@@ -487,6 +494,12 @@
                                                   <table class="theme-border event-card" role="presentation" border="0"
                                                        cellpadding="0" cellspacing="0" width="100%"
                                                        style="border:1px solid #000000;table-layout:fixed;">
+                                                       <!--[if mso]>
+                                                       <colgroup>
+                                                            <col width="266" style="width:199.5pt;">
+                                                            <col width="212" style="width:159pt;">
+                                                       </colgroup>
+                                                       <![endif]-->
                                                        <tr>
                                                             <td class="event-copy theme-inverse-bg theme-inverse-text"
                                                                  width="234" valign="top" bgcolor="#000000"
@@ -505,20 +518,27 @@
                                                                  background="assets/Curator_s Talk (846 x 596).png"
                                                                  bgcolor="#EC008C"
                                                                  style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/Curator_s Talk (846 x 596).png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 <!--[if mso]>
+                                                                 <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
+                                                                      alt="Curator’s Talk" style="width:159pt;height:156pt;">
+                                                                      <v:fill type="frame" aspect="atleast" src="assets/Curator_s Talk (846 x 596).png" color="#EC008C" />
+                                                                 </v:rect>
+                                                                 <![endif]-->
+                                                                 <!--[if !mso]><!-->
                                                                  <img src="assets/Curator_s Talk (846 x 596).png"
-                                                                      width="212" height="150"
-                                                                      alt="Magenta image placeholder for Curator’s Talk"
+                                                                      width="212" height="150" alt="Curator’s Talk"
                                                                       border="0"
                                                                       style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                                 <!--<![endif]-->
                                                             </td>
                                                        </tr>
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
-                                                                 style="font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
                                                                  Ever wondered what goes into creating an exhibition?
                                                                  Join curators from the National Library of Singapore
                                                                  for a behind-the-scenes sharing of <em
-                                                                      class="theme-text">Four Classics:
+                                                                      class="theme-text" style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four Classics:
                                                                       Recast &amp; Retold.</em> Hear lesser-known
                                                                  stories from their research and curatorial journey, and
                                                                  discover how the literary masterpieces continue to
@@ -535,6 +555,12 @@
                                                   <table class="theme-border event-card" role="presentation" border="0"
                                                        cellpadding="0" cellspacing="0" width="100%"
                                                        style="border:1px solid #000000;table-layout:fixed;">
+                                                       <!--[if mso]>
+                                                       <colgroup>
+                                                            <col width="266" style="width:199.5pt;">
+                                                            <col width="212" style="width:159pt;">
+                                                       </colgroup>
+                                                       <![endif]-->
                                                        <tr>
                                                             <td class="event-copy theme-inverse-bg theme-inverse-text"
                                                                  width="234" valign="top" bgcolor="#000000"
@@ -553,17 +579,23 @@
                                                                  valign="middle" background="assets/public-tour.png"
                                                                  bgcolor="#EC008C"
                                                                  style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/public-tour.png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 <!--[if mso]>
+                                                                 <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
+                                                                      alt="Public Tour" style="width:159pt;height:156pt;">
+                                                                      <v:fill type="frame" aspect="atleast" src="assets/public-tour.png" color="#EC008C" />
+                                                                 </v:rect>
+                                                                 <![endif]-->
+                                                                 <!--[if !mso]><!-->
                                                                  <img src="assets/public-tour.png" width="212"
-                                                                      height="150"
-                                                                      alt="Magenta image placeholder for Public Tour"
-                                                                      border="0"
+                                                                      height="150" alt="Public Tour" border="0"
                                                                       style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                                 <!--<![endif]-->
                                                             </td>
                                                        </tr>
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
-                                                                 style="font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
-                                                                 Join a guided tour of <em class="theme-text">Four
+                                                                 style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 Join a guided tour of <em class="theme-text" style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
                                                                       Classics: Recast &amp;
                                                                       Retold!</em> Discover rare early editions,
                                                                  fascinating stories, and interactive digital
@@ -581,6 +613,12 @@
                                                   <table class="theme-border event-card" role="presentation" border="0"
                                                        cellpadding="0" cellspacing="0" width="100%"
                                                        style="border:1px solid #000000;table-layout:fixed;">
+                                                       <!--[if mso]>
+                                                       <colgroup>
+                                                            <col width="266" style="width:199.5pt;">
+                                                            <col width="212" style="width:159pt;">
+                                                       </colgroup>
+                                                       <![endif]-->
                                                        <tr>
                                                             <td class="event-copy theme-inverse-bg theme-inverse-text"
                                                                  width="234" valign="top" bgcolor="#000000"
@@ -600,15 +638,23 @@
                                                                  background="assets/Dr Liu Bo (846 x 596).png"
                                                                  bgcolor="#EC008C"
                                                                  style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/Dr Liu Bo (846 x 596).png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 <!--[if mso]>
+                                                                 <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
+                                                                      alt="Professor Liu" style="width:159pt;height:156pt;">
+                                                                      <v:fill type="frame" aspect="atleast" src="assets/Dr Liu Bo (846 x 596).png" color="#EC008C" />
+                                                                 </v:rect>
+                                                                 <![endif]-->
+                                                                 <!--[if !mso]><!-->
                                                                  <img src="assets/Dr Liu Bo (846 x 596).png" width="212"
                                                                       height="150" alt="Professor Liu" border="0"
                                                                       style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                                 <!--<![endif]-->
                                                             </td>
                                                        </tr>
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
-                                                                 style="font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
-                                                                 Join a guided tour of <em class="theme-text">Four
+                                                                 style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 Join a guided tour of <em class="theme-text" style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
                                                                       Classics: Recast &amp;
                                                                       Retold!</em> Discover rare early editions,
                                                                  fascinating stories, and interactive digital
@@ -634,14 +680,14 @@
                                                                       cellpadding="0">
                                                                       <tr>
                                                                            <td class="theme-inverse-bg" align="center"
-                                                                                bgcolor="#000000"
-                                                                                style="background-color:#000000;"><a
-                                                                                     class="theme-inverse-text"
+                                                                                bgcolor="#000000" valign="middle"
+                                                                                style="background-color:#000000;mso-padding-alt:7px 14px;">
+                                                                                <a class="theme-inverse-text"
                                                                                      href="https://example.com/REPLACE_PROGRAMMES_URL"
                                                                                      target="_blank"
-                                                                                     style="display:inline-block;padding:7px 14px;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;font-weight:bold;text-decoration:none;color:#DAAB28;mso-padding-alt:0;"><!--[if mso]><i style="mso-font-width:100%;mso-text-raise:12pt;" hidden>&nbsp;&nbsp;</i><![endif]-->Check
+                                                                                     style="display:inline-block;padding:7px 14px;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;mso-line-height-rule:exactly;font-weight:bold;text-align:center;text-decoration:none;color:#DAAB28;mso-padding-alt:0;">Check
                                                                                      out more programmes
-                                                                                     &nbsp;→<!--[if mso]><i style="mso-font-width:100%;" hidden>&nbsp;&nbsp;</i><![endif]--></a>
+                                                                                     &nbsp;→</a>
                                                                            </td>
                                                                       </tr>
                                                                  </table>
