@@ -87,6 +87,11 @@
           @media screen and (max-width:600px) {
                .email-container {
                     width: 100% !important;
+                    table-layout: fixed !important;
+               }
+
+               .body-content {
+                    table-layout: fixed !important;
                }
 
                .body-pad {
@@ -132,24 +137,23 @@
                table.event-card,
                table.event-card>tbody,
                table.event-card>tbody>tr,
-               table.event-card>tr,
-               table.event-card>tbody>tr>td,
-               table.event-card>tr>td {
+               table.event-card>tr {
                     display: block !important;
-                    width: 100% !important;
+                    width: auto !important;
                     max-width: 100% !important;
-                    box-sizing: border-box !important;
                }
 
                table.event-card {
                     table-layout: auto !important;
                }
 
+               /* Auto width includes padding even when mail clients strip box-sizing. */
+               table.event-card>tbody>tr>td,
+               table.event-card>tr>td,
                td.event-copy,
                td.event-picture {
                     display: block !important;
-                    width: 100% !important;
-                    box-sizing: border-box !important;
+                    width: auto !important;
                }
 
                td.event-copy {
@@ -295,7 +299,7 @@
                          </tr>
                          <tr>
                               <td class="body-pad" style="padding:0 60px;">
-                                   <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                   <table class="body-content" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
                                         <tr>
                                              <td style="height:26px;font-size:1px;line-height:26px;">&nbsp;</td>
                                         </tr>
@@ -340,7 +344,7 @@
                                         <tr>
                                              <td style=""><a href="https://example.com/REPLACE_VIDEO_URL"
                                                        target="_blank" aria-label="Watch the exhibition video"><img
-                                                            src="assets/video-thumb.png" width="480"
+                                                            src="assets/Video Thumbnail (1919 x 1039).png" width="480"
                                                             alt="Watch the Four Classics: Recast &amp; Retold exhibition video"
                                                             border="0"
                                                             style="display:block;width:100%;max-width:480px;height:auto;"></a>
@@ -497,11 +501,12 @@
                                                                       National Library Building</p>
                                                             </td>
                                                             <td class="event-picture" width="212" height="150"
-                                                                 valign="middle" background="assets/curators-talk.png"
+                                                                 valign="middle"
+                                                                 background="assets/Curator_s Talk (846 x 596).png"
                                                                  bgcolor="#EC008C"
-                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/curators-talk.png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
-                                                                 <img src="assets/curators-talk.png" width="212"
-                                                                      height="150"
+                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/Curator_s Talk (846 x 596).png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 <img src="assets/Curator_s Talk (846 x 596).png"
+                                                                      width="212" height="150"
                                                                       alt="Magenta image placeholder for Curator’s Talk"
                                                                       border="0"
                                                                       style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
@@ -591,11 +596,12 @@
                                                                       National Library Building</p>
                                                             </td>
                                                             <td class="event-picture" width="212" height="150"
-                                                                 valign="middle" background="assets/prof-liu.jpg"
+                                                                 valign="middle"
+                                                                 background="assets/Dr Liu Bo (846 x 596).png"
                                                                  bgcolor="#EC008C"
-                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/prof-liu.jpg');background-size:cover;background-position:center center;background-repeat:no-repeat;">
-                                                                 <img src="assets/prof-liu.jpg" width="212" height="150"
-                                                                      alt="Professor Liu" border="0"
+                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/Dr Liu Bo (846 x 596).png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 <img src="assets/Dr Liu Bo (846 x 596).png" width="212"
+                                                                      height="150" alt="Professor Liu" border="0"
                                                                       style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
                                                             </td>
                                                        </tr>
