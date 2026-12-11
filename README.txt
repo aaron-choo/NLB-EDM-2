@@ -12,7 +12,7 @@ they appear in the supplied designs.
 
 BEFORE SENDING
 1. Upload the files in assets/ and fonts/ to your email platform or public HTTPS host.
-   Replace each relative src="assets/..." and src: url('fonts/...') with the corresponding hosted URL.
+   Replace all relative image paths (img src) and font src: url('fonts/...') with the corresponding hosted URL.
    Local image paths will not load in recipients' email clients.
 2. Replace every URL containing https://example.com/REPLACE_:
    REPLACE_VIDEO_URL, REPLACE_EXHIBITION_URL and REPLACE_PROGRAMMES_URL.

@@ -84,6 +84,22 @@
                text-decoration: none !important;
           }
 
+          /* Visible, natural-ratio images are the fallback when CSS is stripped.
+             Only apply a fixed-height crop where object-fit is supported. */
+          @supports (object-fit: cover) {
+               @media screen and (min-width:601px) {
+                    td.event-picture img {
+                         height: 160px !important;
+                         object-fit: cover;
+                         object-position: center;
+                    }
+
+                    td.event-picture-public-tour img {
+                         height: 170px !important;
+                    }
+               }
+          }
+
           @media screen and (max-width:600px) {
                .email-container {
                     width: 100% !important;
@@ -161,12 +177,12 @@
                }
 
                td.event-picture {
-                    height: 220px !important;
+                    height: auto !important;
                }
 
                td.event-picture img {
                     width: 100% !important;
-                    height: 220px !important;
+                    height: auto !important;
                }
 
                h2 {
@@ -270,10 +286,10 @@
      </style>
      <!--[if mso]>
      <style>
-          /* Keep these dimensions in sync with the VML rectangles below.
-             208px leaves room for the event copy in Outlook's fallback fonts. */
+          /* Keep the Outlook cell height in sync with the VML rectangles below. */
           table.event-card { width:360pt!important; }
-          td.event-picture { width:159pt!important;height:156pt!important; }
+          td.event-picture { width:159pt!important;height:120pt!important; }
+          td.event-picture-public-tour { height:144pt!important; }
           td.event-copy h3, td.event-copy p { mso-line-height-rule:exactly; }
      </style>
      <![endif]-->
@@ -513,22 +529,19 @@
                                                                       Possibility Room &amp; Imagination<br>Room,
                                                                       National Library Building</p>
                                                             </td>
-                                                            <td class="event-picture" width="212" height="150"
-                                                                 valign="middle"
-                                                                 background="assets/Curator_s Talk (846 x 596).png"
+                                                            <td class="event-picture" width="212" valign="middle"
                                                                  bgcolor="#EC008C"
-                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/Curator_s Talk (846 x 596).png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#EC008C;">
                                                                  <!--[if mso]>
                                                                  <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
-                                                                      alt="Curator’s Talk" style="width:159pt;height:156pt;">
+                                                                      alt="Curator’s Talk" style="width:159pt;height:120pt;">
                                                                       <v:fill type="frame" aspect="atleast" src="assets/Curator_s Talk (846 x 596).png" color="#EC008C" />
                                                                  </v:rect>
                                                                  <![endif]-->
                                                                  <!--[if !mso]><!-->
                                                                  <img src="assets/Curator_s Talk (846 x 596).png"
-                                                                      width="212" height="150" alt="Curator’s Talk"
-                                                                      border="0"
-                                                                      style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                                      width="212" alt="Curator’s Talk" border="0"
+                                                                      style="display:block;width:100%;max-width:100%;height:auto;">
                                                                  <!--<![endif]-->
                                                             </td>
                                                        </tr>
@@ -538,7 +551,9 @@
                                                                  Ever wondered what goes into creating an exhibition?
                                                                  Join curators from the National Library of Singapore
                                                                  for a behind-the-scenes sharing of <em
-                                                                      class="theme-text" style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four Classics:
+                                                                      class="theme-text"
+                                                                      style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
+                                                                      Classics:
                                                                       Recast &amp; Retold.</em> Hear lesser-known
                                                                  stories from their research and curatorial journey, and
                                                                  discover how the literary masterpieces continue to
@@ -575,27 +590,27 @@
                                                                       4pm (Chinese)<br>Level 10, Gallery, National
                                                                       Library Building</p>
                                                             </td>
-                                                            <td class="event-picture" width="212" height="150"
-                                                                 valign="middle" background="assets/public-tour.png"
+                                                            <td class="event-picture event-picture-public-tour" width="212" valign="middle"
                                                                  bgcolor="#EC008C"
-                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/public-tour.png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#EC008C;">
                                                                  <!--[if mso]>
                                                                  <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
-                                                                      alt="Public Tour" style="width:159pt;height:156pt;">
-                                                                      <v:fill type="frame" aspect="atleast" src="assets/public-tour.png" color="#EC008C" />
+                                                                      alt="Public Tour" style="width:159pt;height:144pt;">
+                                                                      <v:fill type="frame" aspect="atleast" src="assets/Curator_s Talk (846 x 596).png" color="#EC008C" />
                                                                  </v:rect>
                                                                  <![endif]-->
                                                                  <!--[if !mso]><!-->
-                                                                 <img src="assets/public-tour.png" width="212"
-                                                                      height="150" alt="Public Tour" border="0"
-                                                                      style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                                 <img src="assets/Curator_s Talk (846 x 596).png"
+                                                                      width="212" alt="Public Tour" border="0"
+                                                                      style="display:block;width:100%;max-width:100%;height:auto;">
                                                                  <!--<![endif]-->
                                                             </td>
                                                        </tr>
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
                                                                  style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
-                                                                 Join a guided tour of <em class="theme-text" style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
+                                                                 Join a guided tour of <em class="theme-text"
+                                                                      style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
                                                                       Classics: Recast &amp;
                                                                       Retold!</em> Discover rare early editions,
                                                                  fascinating stories, and interactive digital
@@ -633,28 +648,27 @@
                                                                       Possibility Room &amp; Imagination<br>Room,
                                                                       National Library Building</p>
                                                             </td>
-                                                            <td class="event-picture" width="212" height="150"
-                                                                 valign="middle"
-                                                                 background="assets/Dr Liu Bo (846 x 596).png"
+                                                            <td class="event-picture" width="212" valign="middle"
                                                                  bgcolor="#EC008C"
-                                                                 style="width:212px;height:150px;padding:0;font-size:0;line-height:0;background-color:#EC008C;background-image:url('assets/Dr Liu Bo (846 x 596).png');background-size:cover;background-position:center center;background-repeat:no-repeat;">
+                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#EC008C;">
                                                                  <!--[if mso]>
                                                                  <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
-                                                                      alt="Professor Liu" style="width:159pt;height:156pt;">
+                                                                      alt="Professor Liu" style="width:159pt;height:120pt;">
                                                                       <v:fill type="frame" aspect="atleast" src="assets/Dr Liu Bo (846 x 596).png" color="#EC008C" />
                                                                  </v:rect>
                                                                  <![endif]-->
                                                                  <!--[if !mso]><!-->
                                                                  <img src="assets/Dr Liu Bo (846 x 596).png" width="212"
-                                                                      height="150" alt="Professor Liu" border="0"
-                                                                      style="display:block;width:100%;max-width:none;height:150px;object-fit:cover;object-position:center;opacity:0;">
+                                                                      alt="Professor Liu" border="0"
+                                                                      style="display:block;width:100%;max-width:100%;height:auto;">
                                                                  <!--<![endif]-->
                                                             </td>
                                                        </tr>
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
                                                                  style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
-                                                                 Join a guided tour of <em class="theme-text" style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
+                                                                 Join a guided tour of <em class="theme-text"
+                                                                      style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
                                                                       Classics: Recast &amp;
                                                                       Retold!</em> Discover rare early editions,
                                                                  fascinating stories, and interactive digital
