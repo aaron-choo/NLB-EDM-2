@@ -97,6 +97,19 @@
                     td.event-picture-public-tour img {
                          height: 170px !important;
                     }
+
+                    /* Let the adjacent copy set the portrait cell's height. */
+                    td.event-picture-liu {
+                         position: relative;
+                    }
+
+                    td.event-picture-liu img {
+                         position: absolute;
+                         top: 0;
+                         left: 0;
+                         height: 100% !important;
+                         object-fit: cover;
+                    }
                }
           }
 
@@ -225,18 +238,6 @@
                .brand-bg {
                     background-color: #DAAB28 !important;
                }
-
-               .light-art {
-                    display: none !important;
-                    max-height: 0 !important;
-                    overflow: hidden !important;
-               }
-
-               .dark-art {
-                    display: block !important;
-                    max-height: none !important;
-                    overflow: visible !important;
-               }
           }
 
           /* Additional Outlook dark-mode hooks, where supplied by the client. */
@@ -268,20 +269,6 @@
           [data-ogsc] .brand-bg,
           [data-ogsb] .brand-bg {
                background-color: #DAAB28 !important;
-          }
-
-          [data-ogsc] .light-art,
-          [data-ogsb] .light-art {
-               display: none !important;
-               max-height: 0 !important;
-               overflow: hidden !important;
-          }
-
-          [data-ogsc] .dark-art,
-          [data-ogsb] .dark-art {
-               display: block !important;
-               max-height: none !important;
-               overflow: visible !important;
           }
      </style>
      <!--[if mso]>
@@ -590,8 +577,8 @@
                                                                       4pm (Chinese)<br>Level 10, Gallery, National
                                                                       Library Building</p>
                                                             </td>
-                                                            <td class="event-picture event-picture-public-tour" width="212" valign="middle"
-                                                                 bgcolor="#EC008C"
+                                                            <td class="event-picture event-picture-public-tour"
+                                                                 width="212" valign="middle" bgcolor="#EC008C"
                                                                  style="width:212px;padding:0;font-size:0;line-height:0;background-color:#EC008C;">
                                                                  <!--[if mso]>
                                                                  <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
@@ -640,26 +627,35 @@
                                                                  style="width:234px;background-color:#000000;color:#DAAB28;padding:20px 12px 18px 20px;">
                                                                  <h3 class="theme-inverse-text"
                                                                       style="margin:0 0 20px;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
-                                                                      Guided Tour <span style="font-size:14px;">(by Prof
-                                                                           Liu)</span></h3>
+                                                                      “神魔皆有人情”：《西游记》的世界 (华语) <span
+                                                                           style="font-size:14px;">(讲员：刘波)</span>
+                                                                      <br>
+                                                                      ‘Even Gods and Demons Have Human Feelings’: The
+                                                                      World of Journey to the West (in Mandarin)
+                                                                      <span style="font-size:14px;">(by Dr Liu
+                                                                           Bo)</span>
+                                                                 </h3>
                                                                  <p class="theme-inverse-text"
                                                                       style="margin:0;font-size:12px;line-height:17px;color:#DAAB28;">
-                                                                      Wed, 20 Jan 2027<br>7pm – 8pm<br>Level 5,
+                                                                      2027年3月9日（二）<br>傍晚7-8时</p>
+                                                                 <p class="theme-inverse-text"
+                                                                      style="margin:0;font-size:12px;line-height:17px;color:#DAAB28;">
+                                                                      Tue, 9 Mar 2027<br>7pm – 8pm<br>Level 5,
                                                                       Possibility Room &amp; Imagination<br>Room,
                                                                       National Library Building</p>
                                                             </td>
-                                                            <td class="event-picture" width="212" valign="middle"
+                                                            <td class="event-picture event-picture-liu" width="212" valign="middle"
                                                                  bgcolor="#EC008C"
                                                                  style="width:212px;padding:0;font-size:0;line-height:0;background-color:#EC008C;">
                                                                  <!--[if mso]>
                                                                  <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
-                                                                      alt="Professor Liu" style="width:159pt;height:120pt;">
-                                                                      <v:fill type="frame" aspect="atleast" src="assets/Dr Liu Bo (846 x 596).png" color="#EC008C" />
+                                                                      alt="Dr Liu Bo" style="width:159pt;height:120pt;">
+                                                                      <v:fill type="frame" aspect="atleast" src="assets/Dr Liu Bo (square).jpg" color="#EC008C" />
                                                                  </v:rect>
                                                                  <![endif]-->
                                                                  <!--[if !mso]><!-->
-                                                                 <img src="assets/Dr Liu Bo (846 x 596).png" width="212"
-                                                                      alt="Professor Liu" border="0"
+                                                                 <img src="assets/Dr Liu Bo (square).jpg" width="212"
+                                                                      alt="Dr Liu Bo" border="0"
                                                                       style="display:block;width:100%;max-width:100%;height:auto;">
                                                                  <!--<![endif]-->
                                                             </td>
@@ -667,13 +663,17 @@
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
                                                                  style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
-                                                                 Join a guided tour of <em class="theme-text"
-                                                                      style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
-                                                                      Classics: Recast &amp;
-                                                                      Retold!</em> Discover rare early editions,
-                                                                 fascinating stories, and interactive digital
-                                                                 experiences that bring the Four Great Classic Novels of
-                                                                 Chinese literature to life.</td>
+                                                                 《西游记》是一部神魔小说，富有奇幻色彩，极具想象力。书中的神魔都有着普通人的喜怒哀乐、恩怨情仇，故事情节也映射着明代市井社会的人情百态。‌‌诚如鲁迅所说，“神魔皆有人情，精魅亦通世故”，本讲座将具体说明《西游记》神话故事背后的人性温度与现实关照。
+                                                                 <br>
+                                                                 Journey to the West is a novel about gods and demons
+                                                                 who share the joys and sorrows, loves and grudges of
+                                                                 ordinary
+                                                                 people. Its stories reflect the complexities of
+                                                                 everyday urban life in Ming dynasty China. This talk
+                                                                 explores the human
+                                                                 dimensions of these fantastical tales and their
+                                                                 connections to real life.
+                                                            </td>
                                                        </tr>
                                                   </table>
                                              </td>
@@ -718,19 +718,9 @@
                          </tr>
                          <tr>
                               <td class="brand-bg" bgcolor="#DAAB28" style="background-color:#DAAB28;">
-                                   <div class="light-art" style="display:block;"><img src="assets/footer-light.png"
-                                             width="600"
-                                             alt="Organised by National Library Singapore. In partnership with National Library of China. Part of 文明桥梁计划. Supported by Kuok Group Singapore, Community Foundation of Singapore, LWC Charity Fund, Hoperizon Fund and Birdflower Fund."
-                                             border="0" style="display:block;width:100%;max-width:600px;height:auto;">
-                                   </div>
-                                   <!--[if !mso]><!-->
-                                   <div class="dark-art"
-                                        style="display:none;max-height:0;overflow:hidden;mso-hide:all;"><img
-                                             src="assets/footer-dark.png" width="600"
-                                             alt="Organised by National Library Singapore. In partnership with National Library of China. Part of 文明桥梁计划. Supported by Kuok Group Singapore, Community Foundation of Singapore, LWC Charity Fund, Hoperizon Fund and Birdflower Fund."
-                                             border="0" style="display:block;width:100%;max-width:600px;height:auto;">
-                                   </div>
-                                   <!--<![endif]-->
+                                   <img src="assets/footer.png" width="600"
+                                        alt="Organised by National Library Singapore. In partnership with National Library of China. Part of 文明桥梁计划. Supported by Kuok Group Singapore, Community Foundation of Singapore, LWC Charity Fund, Hoperizon Fund and Birdflower Fund."
+                                        border="0" style="display:block;width:100%;max-width:600px;height:auto;">
                               </td>
                          </tr>
                     </table>
