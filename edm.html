@@ -11,49 +11,21 @@
      <title>Four Classics: Recast &amp; Retold</title>
      <!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]-->
      <style>
-          @font-face {
-               font-family: 'Agipo';
-               src: url('fonts/Agipo%20Bold.otf') format('opentype');
-               font-weight: 700;
-               font-style: normal;
-          }
-
-          @font-face {
-               font-family: 'Agipo';
-               src: url('fonts/Agipo%20Bold%20Italic.otf') format('opentype');
-               font-weight: 700;
-               font-style: italic;
-          }
-
-          @font-face {
-               font-family: 'Transducer Condensed';
-               src: url('fonts/Transducer%20Condensed%20Bold.otf') format('opentype');
-               font-weight: 700;
-               font-style: normal;
-          }
-
-          @font-face {
-               font-family: 'Transducer Condensed';
-               src: url('fonts/Transducer%20Condensed%20Bold%20Oblique.otf') format('opentype');
-               font-weight: 700;
-               font-style: italic;
-          }
-
           body,
           table,
           td {
-               font-family: 'Agipo', Arial, Helvetica, sans-serif;
+               font-family: Arial, Helvetica, sans-serif;
                font-weight: 700;
           }
 
           .theme-text {
-               font-family: 'Transducer Condensed', Impact, 'Arial Narrow', Arial, sans-serif;
+               font-family: Impact, 'Arial Narrow', Arial, sans-serif;
                font-weight: 700;
           }
 
           em,
           i {
-               font-family: 'Agipo', Arial, Helvetica, sans-serif;
+               font-family: Arial, Helvetica, sans-serif;
                font-weight: 700;
                font-style: italic;
           }
@@ -84,36 +56,40 @@
                text-decoration: none !important;
           }
 
-          /* Visible, natural-ratio images are the fallback when CSS is stripped.
-             Only apply a fixed-height crop where object-fit is supported. */
+          /* Keep natural-ratio images as the fallback when CSS is stripped. */
           @supports (object-fit: cover) {
                @media screen and (min-width:601px) {
-                    td.event-picture img {
-                         height: 160px !important;
-                         object-fit: cover;
-                         object-position: center;
-                    }
 
-                    td.event-picture-public-tour img {
-                         height: 170px !important;
-                    }
-
-                    /* Let the adjacent copy set the portrait cell's height. */
-                    td.event-picture-liu {
+                    /* The adjacent copy determines each image cell's height. */
+                    td.event-picture {
                          position: relative;
+                         overflow: hidden;
                     }
 
-                    td.event-picture-liu img {
+                    td.event-picture img {
                          position: absolute;
                          top: 0;
                          left: 0;
+                         width: 100% !important;
                          height: 100% !important;
                          object-fit: cover;
+                         object-position: center;
                     }
                }
           }
 
           @media screen and (max-width:600px) {
+               img.mobile-full-width {
+                    width: 100% !important;
+                    max-width: 100% !important;
+                    height: auto !important;
+               }
+
+               table.row-content {
+                    width: 100% !important;
+                    max-width: 600px !important;
+               }
+
                .email-container {
                     width: 100% !important;
                     table-layout: fixed !important;
@@ -298,7 +274,7 @@
                     <!--[if mso]><table role="presentation" width="600" border="0" cellspacing="0" cellpadding="0"><tr><td><![endif]-->
                     <table class="email-container theme-bg theme-text" role="presentation" width="600" border="0"
                          cellspacing="0" cellpadding="0" bgcolor="#DAAB28"
-                         style="width:100%;max-width:600px;background-color:#DAAB28;color:#000000;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;font-weight:bold;">
+                         style="width:100%;max-width:600px;background-color:#DAAB28;color:#000000;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:17px;font-weight:bold;">
                          <tr>
                               <td>
                                    <img src="assets/hero.png" width="600"
@@ -316,7 +292,7 @@
                                         <tr>
                                              <td style="">
                                                   <h2 class="theme-text"
-                                                       style="margin:0;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
+                                                       style="margin:0;font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
                                                        From epic journeys to tragic romances,<br
                                                             class="desktop-break">walk right into the stories you’ve
                                                        heard about.</h2>
@@ -335,11 +311,12 @@
                                                                  adventures to intimate dramas of love and loss, the
                                                                  Four Great Classic Novels of Chinese literature span
                                                                  extraordinary worlds and timeless human experiences.
-                                                                 Explore rare</td>
+                                                            </td>
                                                             <td class="gutter" width="60"
                                                                  style="width:60px;font-size:1px;">&nbsp;</td>
                                                             <td class="stack" width="210" valign="top"
-                                                                 style="width:210px;">treasures from the National
+                                                                 style="width:210px;">Explore rare treasures from the
+                                                                 National
                                                                  Library of China, exhibited overseas for the first
                                                                  time, alongside interactive digital experiences and
                                                                  artefacts from the National Library of Singapore
@@ -354,6 +331,7 @@
                                         <tr>
                                              <td style=""><a href="https://example.com/REPLACE_VIDEO_URL"
                                                        target="_blank" aria-label="Watch the exhibition video"><img
+                                                            class="mobile-full-width"
                                                             src="assets/Video Thumbnail (1919 x 1039).png" width="480"
                                                             alt="Watch the Four Classics: Recast &amp; Retold exhibition video"
                                                             border="0"
@@ -406,7 +384,7 @@
                                                                                 <a class="theme-inverse-text"
                                                                                      href="https://example.com/REPLACE_EXHIBITION_URL"
                                                                                      target="_blank"
-                                                                                     style="display:inline-block;padding:7px 14px;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;mso-line-height-rule:exactly;font-weight:bold;text-align:center;text-decoration:none;color:#DAAB28;mso-padding-alt:0;">Visit
+                                                                                     style="display:inline-block;padding:7px 14px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;mso-line-height-rule:exactly;font-weight:bold;text-align:center;text-decoration:none;color:#DAAB28;mso-padding-alt:0;">Visit
                                                                                      Now
                                                                                      &nbsp;→</a>
                                                                            </td>
@@ -423,7 +401,7 @@
                                         <tr>
                                              <td style="">
                                                   <h2 class="theme-text"
-                                                       style="margin:0;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:16px;line-height:1.2;font-weight:bold;color:#000000;">
+                                                       style="margin:0;font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:16px;line-height:1.2;font-weight:bold;color:#000000;">
                                                        Look out for the Four Classics Roving Exhibition, happening at
                                                        Punggol Library, Geylang East Library and Jurong East Library!
                                                   </h2>
@@ -443,7 +421,7 @@
                                         <tr>
                                              <td style="">
                                                   <h2 class="theme-text"
-                                                       style="margin:0;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
+                                                       style="margin:0;font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
                                                        Satellite Exhibition</h2>
                                              </td>
                                         </tr>
@@ -451,7 +429,8 @@
                                              <td style="height:20px;font-size:1px;line-height:20px;">&nbsp;</td>
                                         </tr>
                                         <tr>
-                                             <td style=""><img src="assets/satellite-exhibition.jpg" width="480"
+                                             <td style=""><img class="mobile-full-width"
+                                                       src="assets/satellite-exhibition.jpg" width="480"
                                                        alt="Satellite exhibition with red display panels and a pink blossom tree"
                                                        border="0"
                                                        style="display:block;width:100%;max-width:480px;height:auto;">
@@ -485,7 +464,7 @@
                                         <tr>
                                              <td style="">
                                                   <h2 class="theme-text"
-                                                       style="margin:0;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
+                                                       style="margin:0;font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:28px;line-height:1.2;font-weight:bold;color:#000000;">
                                                        Programme Highlights</h2>
                                              </td>
                                         </tr>
@@ -508,7 +487,7 @@
                                                                  width="234" valign="top" bgcolor="#000000"
                                                                  style="width:234px;background-color:#000000;color:#DAAB28;padding:20px 12px 18px 20px;">
                                                                  <h3 class="theme-inverse-text"
-                                                                      style="margin:0 0 20px;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
+                                                                      style="margin:0 0 20px;font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
                                                                       Curator’s Talk</h3>
                                                                  <p class="theme-inverse-text"
                                                                       style="margin:0;font-size:12px;line-height:17px;color:#DAAB28;">
@@ -517,12 +496,12 @@
                                                                       National Library Building</p>
                                                             </td>
                                                             <td class="event-picture" width="212" valign="middle"
-                                                                 bgcolor="#EC008C"
-                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#EC008C;">
+                                                                 bgcolor="#DAAB28"
+                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#DAAB28;">
                                                                  <!--[if mso]>
                                                                  <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
                                                                       alt="Curator’s Talk" style="width:159pt;height:120pt;">
-                                                                      <v:fill type="frame" aspect="atleast" src="assets/Curator_s Talk (846 x 596).png" color="#EC008C" />
+                                                                      <v:fill type="frame" aspect="atleast" src="assets/Curator_s Talk (846 x 596).png" color="#DAAB28" />
                                                                  </v:rect>
                                                                  <![endif]-->
                                                                  <!--[if !mso]><!-->
@@ -534,12 +513,12 @@
                                                        </tr>
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
-                                                                 style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 style="font-family:Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
                                                                  Ever wondered what goes into creating an exhibition?
                                                                  Join curators from the National Library of Singapore
                                                                  for a behind-the-scenes sharing of <em
                                                                       class="theme-text"
-                                                                      style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
+                                                                      style="font-family:Arial,Helvetica,sans-serif;">Four
                                                                       Classics:
                                                                       Recast &amp; Retold.</em> Hear lesser-known
                                                                  stories from their research and curatorial journey, and
@@ -568,7 +547,7 @@
                                                                  width="234" valign="top" bgcolor="#000000"
                                                                  style="width:234px;background-color:#000000;color:#DAAB28;padding:20px 12px 18px 20px;">
                                                                  <h3 class="theme-inverse-text"
-                                                                      style="margin:0 0 20px;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
+                                                                      style="margin:0 0 20px;font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
                                                                       Public Tour <span style="font-size:14px;">(led by
                                                                            docents)</span></h3>
                                                                  <p class="theme-inverse-text"
@@ -578,12 +557,12 @@
                                                                       Library Building</p>
                                                             </td>
                                                             <td class="event-picture event-picture-public-tour"
-                                                                 width="212" valign="middle" bgcolor="#EC008C"
-                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#EC008C;">
+                                                                 width="212" valign="middle" bgcolor="#DAAB28"
+                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#DAAB28;">
                                                                  <!--[if mso]>
                                                                  <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
                                                                       alt="Public Tour" style="width:159pt;height:144pt;">
-                                                                      <v:fill type="frame" aspect="atleast" src="assets/Curator_s Talk (846 x 596).png" color="#EC008C" />
+                                                                      <v:fill type="frame" aspect="atleast" src="assets/Curator_s Talk (846 x 596).png" color="#DAAB28" />
                                                                  </v:rect>
                                                                  <![endif]-->
                                                                  <!--[if !mso]><!-->
@@ -595,9 +574,9 @@
                                                        </tr>
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
-                                                                 style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 style="font-family:Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
                                                                  Join a guided tour of <em class="theme-text"
-                                                                      style="font-family:'Agipo',Arial,Helvetica,sans-serif;">Four
+                                                                      style="font-family:Arial,Helvetica,sans-serif;">Four
                                                                       Classics: Recast &amp;
                                                                       Retold!</em> Discover rare early editions,
                                                                  fascinating stories, and interactive digital
@@ -626,7 +605,7 @@
                                                                  width="234" valign="top" bgcolor="#000000"
                                                                  style="width:234px;background-color:#000000;color:#DAAB28;padding:20px 12px 18px 20px;">
                                                                  <h3 class="theme-inverse-text"
-                                                                      style="margin:0 0 20px;font-family:'Transducer Condensed',Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
+                                                                      style="margin:0 0 20px;font-family:Impact,'Arial Narrow',Arial,sans-serif;font-size:20px;line-height:24px;color:#DAAB28;">
                                                                       “神魔皆有人情”：《西游记》的世界 (华语) <span
                                                                            style="font-size:14px;">(讲员：刘波)</span>
                                                                       <br>
@@ -644,13 +623,13 @@
                                                                       Possibility Room &amp; Imagination<br>Room,
                                                                       National Library Building</p>
                                                             </td>
-                                                            <td class="event-picture event-picture-liu" width="212" valign="middle"
-                                                                 bgcolor="#EC008C"
-                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#EC008C;">
+                                                            <td class="event-picture" width="212" valign="middle"
+                                                                 bgcolor="#DAAB28"
+                                                                 style="width:212px;padding:0;font-size:0;line-height:0;background-color:#DAAB28;">
                                                                  <!--[if mso]>
                                                                  <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false"
                                                                       alt="Dr Liu Bo" style="width:159pt;height:120pt;">
-                                                                      <v:fill type="frame" aspect="atleast" src="assets/Dr Liu Bo (square).jpg" color="#EC008C" />
+                                                                      <v:fill type="frame" aspect="atleast" src="assets/Dr Liu Bo (square).jpg" color="#DAAB28" />
                                                                  </v:rect>
                                                                  <![endif]-->
                                                                  <!--[if !mso]><!-->
@@ -662,7 +641,7 @@
                                                        </tr>
                                                        <tr>
                                                             <td class="theme-text theme-border" colspan="2"
-                                                                 style="font-family:'Agipo',Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
+                                                                 style="font-family:Arial,Helvetica,sans-serif;border-top:1px solid #000000;padding:14px 20px 16px;color:#000000;font-size:12px;line-height:17px;">
                                                                  《西游记》是一部神魔小说，富有奇幻色彩，极具想象力。书中的神魔都有着普通人的喜怒哀乐、恩怨情仇，故事情节也映射着明代市井社会的人情百态。‌‌诚如鲁迅所说，“神魔皆有人情，精魅亦通世故”，本讲座将具体说明《西游记》神话故事背后的人性温度与现实关照。
                                                                  <br>
                                                                  Journey to the West is a novel about gods and demons
@@ -699,7 +678,7 @@
                                                                                 <a class="theme-inverse-text"
                                                                                      href="https://example.com/REPLACE_PROGRAMMES_URL"
                                                                                      target="_blank"
-                                                                                     style="display:inline-block;padding:7px 14px;font-family:'Agipo',Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;mso-line-height-rule:exactly;font-weight:bold;text-align:center;text-decoration:none;color:#DAAB28;mso-padding-alt:0;">Check
+                                                                                     style="display:inline-block;padding:7px 14px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;mso-line-height-rule:exactly;font-weight:bold;text-align:center;text-decoration:none;color:#DAAB28;mso-padding-alt:0;">Check
                                                                                      out more programmes
                                                                                      &nbsp;→</a>
                                                                            </td>
@@ -727,6 +706,179 @@
                     <!--[if mso]></td></tr></table><![endif]-->
                </td>
           </tr>
+     </table>
+     <table class="row row-5" align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"
+          style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+          <tbody>
+               <tr>
+                    <td>
+                         <table class="row-content stack" align="center" border="0" cellpadding="0" cellspacing="0"
+                              role="presentation"
+                              style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #0047bb; border-radius: 0; color: #000000; width: 600px; margin: 0 auto;"
+                              width="600">
+                              <tbody>
+                                   <tr>
+                                        <td class="column column-1" width="100%"
+                                             style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; padding-left: 10px; padding-right: 10px; vertical-align: top;">
+                                             <table class="divider_block block-1" width="100%" border="0"
+                                                  cellpadding="10" cellspacing="0" role="presentation"
+                                                  style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                  <tr>
+                                                       <td class="pad">
+                                                            <div class="alignment" align="center">
+                                                                 <table border="0" cellpadding="0" cellspacing="0"
+                                                                      role="presentation" width="100%"
+                                                                      style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                                      <tr>
+                                                                           <td class="divider_inner"
+                                                                                style="font-size: 1px; line-height: 1px; border-top: 1px solid #dddddd;">
+                                                                                <span
+                                                                                     style="word-break: break-word;">&#8202;</span>
+                                                                           </td>
+                                                                      </tr>
+                                                                 </table>
+                                                            </div>
+                                                       </td>
+                                                  </tr>
+                                             </table>
+                                        </td>
+                                   </tr>
+                              </tbody>
+                         </table>
+                    </td>
+               </tr>
+          </tbody>
+     </table>
+     <table class="row row-6" align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"
+          style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+          <tbody>
+               <tr>
+                    <td>
+                         <table class="row-content" align="center" border="0" cellpadding="0" cellspacing="0"
+                              role="presentation"
+                              style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #0047bb; border-radius: 0; color: #000000; width: 600px; margin: 0 auto;"
+                              width="600">
+                              <tbody>
+                                   <tr>
+                                        <td class="column column-1" width="33.333333333333336%"
+                                             style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top;">
+                                             <table class="image_block block-1" width="100%" border="0" cellpadding="0"
+                                                  cellspacing="0" role="presentation"
+                                                  style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                  <tr>
+                                                       <td class="pad"
+                                                            style="padding-left:15px;padding-right:15px;width:100%;">
+                                                            <div class="alignment" align="center">
+                                                                 <div style="max-width: 170px;"><a
+                                                                           alias="https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations?utm_campaign=4classics-202612&utm_medium=email&utm_source=newsletter&utm_content=planyourvisit-footer"
+                                                                           href="https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations?utm_campaign=4classics-202612&utm_medium=email&utm_source=newsletter&utm_content=planyourvisit-footer"
+                                                                           target="_blank"><img
+                                                                                src="https://image.experience.nlb.gov.sg/lib/fe2711747364047f7d1378/m/1/c31af11a-e250-482f-8e72-76f3eb375e5a.png"
+                                                                                style="display: block; height: auto; border: 0; width: 100%;"
+                                                                                width="170" alt="Plan your visit"
+                                                                                title="Plan your visit"
+                                                                                height="auto"></a>
+                                                                 </div>
+                                                            </div>
+                                                       </td>
+                                                  </tr>
+                                             </table>
+                                        </td>
+                                        <td class="column column-2" width="33.333333333333336%"
+                                             style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top;">
+                                             <table class="image_block block-1" width="100%" border="0" cellpadding="0"
+                                                  cellspacing="0" role="presentation"
+                                                  style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                  <tr>
+                                                       <td class="pad"
+                                                            style="padding-left:15px;padding-right:15px;width:100%;">
+                                                            <div class="alignment" align="center">
+                                                                 <div style="max-width: 170px;"><a
+                                                                           alias="https://www.nlb.gov.sg/main/whats-on/events?utm_campaign=4classics-202612&utm_medium=email&utm_source=newsletter&utm_content=whatson-footer"
+                                                                           href="https://www.nlb.gov.sg/main/whats-on/events?utm_campaign=4classics-202612&utm_medium=email&utm_source=newsletter&utm_content=whatson-footer"
+                                                                           target="_blank"><img
+                                                                                src="https://image.experience.nlb.gov.sg/lib/fe2711747364047f7d1378/m/1/eb5a9167-7f5f-4a6a-8d10-6db053805c13.png"
+                                                                                style="display: block; height: auto; border: 0; width: 100%;"
+                                                                                width="170" alt="See what's on at NLB"
+                                                                                title="See what's on at NLB"
+                                                                                height="auto"></a></div>
+                                                            </div>
+                                                       </td>
+                                                  </tr>
+                                             </table>
+                                        </td>
+                                        <td class="column column-3" width="33.333333333333336%"
+                                             style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; vertical-align: top;">
+                                             <table class="image_block block-1" width="100%" border="0" cellpadding="0"
+                                                  cellspacing="0" role="presentation"
+                                                  style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                  <tr>
+                                                       <td class="pad"
+                                                            style="padding-left:15px;padding-right:15px;width:100%;">
+                                                            <div class="alignment" align="center">
+                                                                 <div style="max-width: 170px;"><a
+                                                                           alias="https://eresources.nlb.gov.sg/main/?utm_campaign=4classics-202612&utm_medium=email&utm_source=newsletter&utm_content=eresources-footer"
+                                                                           href="https://eresources.nlb.gov.sg/main/?utm_campaign=4classics-202612&utm_medium=email&utm_source=newsletter&utm_content=eresources-footer"
+                                                                           target="_blank"><img
+                                                                                src="https://image.experience.nlb.gov.sg/lib/fe2711747364047f7d1378/m/1/8c7c9df6-1ca4-48ae-9382-818e44ec955c.png"
+                                                                                style="display: block; height: auto; border: 0; width: 100%;"
+                                                                                width="170"
+                                                                                alt="Access an expansive collection of eResources through NLB"
+                                                                                title="Access an expansive collection of eResources through NLB"
+                                                                                height="auto"></a></div>
+                                                            </div>
+                                                       </td>
+                                                  </tr>
+                                             </table>
+                                        </td>
+                                   </tr>
+                              </tbody>
+                         </table>
+                    </td>
+               </tr>
+          </tbody>
+     </table>
+     <table class="row row-7" align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation"
+          style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+          <tbody>
+               <tr>
+                    <td>
+                         <table class="row-content stack" align="center" border="0" cellpadding="0" cellspacing="0"
+                              role="presentation"
+                              style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; background-color: #0047bb; border-radius: 0; color: #000000; width: 600px; margin: 0 auto;"
+                              width="600">
+                              <tbody>
+                                   <tr>
+                                        <td class="column column-1" width="100%"
+                                             style="mso-table-lspace: 0pt; mso-table-rspace: 0pt; font-weight: 400; text-align: left; padding-left: 10px; padding-right: 10px; vertical-align: top;">
+                                             <table class="divider_block block-1" width="100%" border="0"
+                                                  cellpadding="10" cellspacing="0" role="presentation"
+                                                  style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                  <tr>
+                                                       <td class="pad">
+                                                            <div class="alignment" align="center">
+                                                                 <table border="0" cellpadding="0" cellspacing="0"
+                                                                      role="presentation" width="100%"
+                                                                      style="mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
+                                                                      <tr>
+                                                                           <td class="divider_inner"
+                                                                                style="font-size: 1px; line-height: 1px; border-top: 1px solid #dddddd;">
+                                                                                <span
+                                                                                     style="word-break: break-word;">&#8202;</span>
+                                                                           </td>
+                                                                      </tr>
+                                                                 </table>
+                                                            </div>
+                                                       </td>
+                                                  </tr>
+                                             </table>
+                                        </td>
+                                   </tr>
+                              </tbody>
+                         </table>
+                    </td>
+               </tr>
+          </tbody>
      </table>
 </body>
 
